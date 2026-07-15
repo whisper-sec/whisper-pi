@@ -25,7 +25,21 @@ advertises:
   Whisper agent, and whose, and read its public RDAP. Works for everyone.
 - **With `WHISPER_API_KEY`** (or `whisper login`): the full control plane
   (`whisper_register`, `whisper_list`, `whisper_policy`, `whisper_logs`, `whisper_revoke`,
-  `whisper_egress_config`) and `/128` egress.
+  `whisper_egress_config`), `/128` egress, and the security-graph tools (below).
+
+## Query the security graph
+
+With a key, the tool surface also includes the [whisper.security](https://www.whisper.security)
+graph - 3.6B nodes (hostnames, IPs, ASNs, certs, threat intel), the same graph the Whisper
+resolver consults on every lookup. `whisper_graph_query` runs raw parameterised Cypher, and
+every catalog recipe is its own tool: `whisper_identify`, `whisper_assess`, `whisper_variants`,
+`whisper_typosquat`, `whisper_attackSurface`, ... 29 in all (graph tools ship in whisper CLI
+v0.130.0+). Just ask Pi:
+
+> Run whisper_assess on 8.8.8.8 and tell me its threat posture.
+
+Docs: https://www.whisper.security/docs (the raw Cypher API:
+https://www.whisper.security/docs/cypher-api).
 
 ## Prove the egress
 
