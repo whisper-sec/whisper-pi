@@ -35,7 +35,7 @@ export default async function whisperPi(pi) {
       // otherwise passes only a minimal default env, which would strand the keyed tier.
       env: { ...process.env },
     });
-    client = new Client({ name: "whisper-pi", version: "0.1.0" });
+    client = new Client({ name: "whisper-pi", version: "0.1.1" });
     await client.connect(transport);
   } catch (err) {
     // Fail open: whisper CLI missing or the MCP server failed to start.

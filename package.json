@@ -1,7 +1,7 @@
 {
   "name": "whisper-pi",
-  "version": "0.1.0",
-  "description": "Native Pi extension: give a Pi coding agent a real, routable Whisper IPv6 /128 identity - keyless verify/RDAP, and the full control plane + /128 egress with a key.",
+  "version": "0.1.1",
+  "description": "Native Pi extension: give a Pi coding agent a real, routable Whisper IPv6 /128 identity - keyless verify/RDAP; the full control plane, /128 egress, and the whisper.security graph (Cypher + 29 recipes) with a key.",
   "type": "module",
   "license": "MIT",
   "author": {
@@ -21,7 +21,10 @@
     "whisper",
     "agent-identity",
     "ipv6",
-    "egress"
+    "egress",
+    "security-graph",
+    "cypher",
+    "threat-intelligence"
   ],
   "pi": {
     "extensions": [
