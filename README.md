@@ -30,7 +30,7 @@ advertises:
 ## Query the security graph
 
 With a key, the tool surface also includes the [whisper.security](https://www.whisper.security)
-graph - 3.6B nodes (hostnames, IPs, ASNs, certs, threat intel), the same graph the Whisper
+graph - 7.4B nodes (hostnames, IPs, ASNs, certs, threat intel), the same graph the Whisper
 resolver consults on every lookup. `whisper_graph_query` runs raw parameterised Cypher, and
 every catalog recipe is its own tool: `whisper_identify`, `whisper_assess`, `whisper_variants`,
 `whisper_typosquat`, `whisper_attackSurface`, ... 29 in all (graph tools ship in whisper CLI
